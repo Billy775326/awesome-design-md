@@ -170,6 +170,7 @@ You can [request a DESIGN.md](https://getdesign.md/request) for specific website
 - [**Notion**](https://getdesign.md/notion/design-md) - All-in-one workspace. Warm minimalism, serif headings, soft surfaces
 - [**Resend**](https://getdesign.md/resend/design-md) - Email API for developers. Minimal dark theme, monospace accents
 - [**SAP**](https://getdesign.md/sap/design-md) - Enterprise business software. White canvas, flat blue bands, application-frame chrome
+- [**Slack**](https://getdesign.md/slack/design-md) - Workplace messaging. Deep aubergine, cream and lavender gradients, blue links and pill buttons
 - [**Todoist**](https://getdesign.md/todoist/design-md) - Task manager. Warm off-white page, Graphik headlines, single tactile red action
 - [**Zapier**](https://getdesign.md/zapier/design-md) - Automation platform. Warm orange, friendly illustration-driven
 
